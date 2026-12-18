@@ -29,7 +29,10 @@ const profiles = {
       ["2023 – Sekarang", "STMIK Widya Cipta Dharma · S1 Teknik Informatika · NIM 2343044"],
       ["2020 – 2023", "SMAN 1 Linggang Bigung · Lulus 2023"]
     ],
-    experience: [["2026", "Dinas Pendidikan dan Kebudayaan Kabupaten Kutai Barat · Magang / pengenalan lingkungan kerja instansi pemerintah"]],
+    experience: [
+      ["2026 – Sekarang", "Pengalaman IT · Pengembangan perangkat lunak, pengelolaan data, dan dukungan teknologi informasi"],
+      ["2026", "Dinas Pendidikan dan Kebudayaan Kabupaten Kutai Barat · Magang / pengenalan lingkungan kerja instansi pemerintah"]
+    ],
     skills: ["Teknologi Informasi", "Magang Pemerintahan", "Kegiatan Sosial", "Eksplorasi Alam", "Running"]
   },
   syahfiq: {
